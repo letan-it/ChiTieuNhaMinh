@@ -1,0 +1,312 @@
+/* Global Styles */
+@import 'primeicons/primeicons.css';
+
+:root {
+  --primary: #FF7AA2;
+  --secondary: #7BC8F6;
+  --success: #74D99F;
+  --warning: #FFD166;
+  --background: #FFF8F5;
+  --surface: #FFFFFF;
+  --text-primary: #2D2D2D;
+  --text-secondary: #8A8A8A;
+  --border: #FFE0E9;
+  --shadow: rgba(0, 0, 0, 0.08);
+  --danger: #FF6B6B;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  color: var(--text-primary);
+  background: var(--background);
+  overscroll-behavior-y: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* App wrapper for desktop */
+.app-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: linear-gradient(135deg, #FFF0F3 0%, #FFF8F5 50%, #F0F8FF 100%);
+}
+
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--background);
+  position: relative;
+  overflow-x: hidden;
+}
+
+@media (min-width: 768px) {
+  .app-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 20px;
+  }
+
+  .app-container {
+    width: 414px;
+    max-width: 414px;
+    min-height: auto;
+    height: auto;
+    min-height: 90vh;
+    border-radius: 40px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12), 0 0 0 8px rgba(255, 255, 255, 0.5);
+    overflow: hidden;
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+/* PrimeNG overrides */
+.p-component {
+  font-family: 'Nunito', sans-serif !important;
+}
+
+.p-inputtext {
+  border-radius: 16px !important;
+  border: 2px solid var(--border) !important;
+  padding: 14px 16px !important;
+  font-family: 'Nunito', sans-serif !important;
+  transition: all 0.2s ease !important;
+
+  &:focus {
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 3px rgba(255, 122, 162, 0.15) !important;
+  }
+}
+
+.p-password {
+  width: 100%;
+
+  .p-inputtext {
+    width: 100%;
+  }
+}
+
+.p-button {
+  border-radius: 18px !important;
+  font-family: 'Nunito', sans-serif !important;
+  font-weight: 600 !important;
+  transition: all 0.2s ease !important;
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+.p-button-primary {
+  background: var(--primary) !important;
+  border-color: var(--primary) !important;
+
+  &:hover {
+    background: #FF5A8A !important;
+    border-color: #FF5A8A !important;
+  }
+}
+
+.p-card {
+  border-radius: 24px !important;
+  box-shadow: 0 8px 24px var(--shadow) !important;
+  border: none !important;
+}
+
+.p-toast {
+  .p-toast-message {
+    border-radius: 16px !important;
+    box-shadow: 0 8px 24px var(--shadow) !important;
+  }
+}
+
+.p-confirm-dialog {
+  .p-dialog-content {
+    border-radius: 24px !important;
+  }
+}
+
+.p-calendar {
+  .p-inputtext {
+    width: 100%;
+  }
+}
+
+.p-tabview {
+  .p-tabview-nav {
+    border-radius: 16px !important;
+    background: var(--background) !important;
+    padding: 4px !important;
+
+    li {
+      .p-tabview-nav-link {
+        border-radius: 12px !important;
+        font-weight: 600 !important;
+        font-family: 'Nunito', sans-serif !important;
+
+        &:not(.p-highlight) {
+          color: var(--text-secondary) !important;
+        }
+      }
+
+      &.p-highlight .p-tabview-nav-link {
+        background: var(--primary) !important;
+        color: white !important;
+      }
+    }
+  }
+}
+
+.p-chip {
+  border-radius: 12px !important;
+  font-weight: 600 !important;
+  font-family: 'Nunito', sans-serif !important;
+}
+
+.p-table {
+  .p-datatable-header {
+    background: transparent !important;
+    border: none !important;
+  }
+
+  .p-datatable-thead > tr > th {
+    background: var(--background) !important;
+    font-family: 'Nunito', sans-serif !important;
+    font-weight: 700 !important;
+    border: none !important;
+  }
+
+  .p-datatable-tbody > tr {
+    border-radius: 12px !important;
+
+    > td {
+      font-family: 'Nunito', sans-serif !important;
+      border: none !important;
+      border-bottom: 1px solid var(--border) !important;
+    }
+
+    &:nth-child(even) {
+      background: rgba(255, 122, 162, 0.03) !important;
+    }
+  }
+}
+
+.p-fileupload {
+  .p-fileupload-buttonbar {
+    border-radius: 20px 20px 0 0 !important;
+  }
+
+  .p-fileupload-content {
+    border-radius: 0 0 20px 20px !important;
+  }
+}
+
+.p-inputnumber {
+  width: 100%;
+
+  .p-inputtext {
+    width: 100%;
+  }
+}
+
+.p-textarea {
+  border-radius: 16px !important;
+  border: 2px solid var(--border) !important;
+  font-family: 'Nunito', sans-serif !important;
+
+  &:focus {
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 3px rgba(255, 122, 162, 0.15) !important;
+  }
+}
+
+.p-skeleton {
+  border-radius: 12px !important;
+}
+
+/* Animation keyframes */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes countUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Page content padding for bottom nav */
+.page-content {
+  padding: 16px;
+  padding-bottom: 88px;
+  min-height: 100%;
+}
+
+/* Safe area for notched phones */
+@supports (padding-top: env(safe-area-inset-top)) {
+  .safe-area-top {
+    padding-top: env(safe-area-inset-top);
+  }
+
+  .safe-area-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}

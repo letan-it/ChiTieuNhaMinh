@@ -1,0 +1,1 @@
+{"ast":null,"code":"export const DEFAULT_USERS = [{\n  id: 1,\n  username: 'hanhtran',\n  password: '123qwe',\n  displayName: 'Vợ',\n  avatar: 'assets/avatars/wife.png'\n}, {\n  id: 2,\n  username: 'tanle',\n  password: '123qwe',\n  displayName: 'Chồng',\n  avatar: 'assets/avatars/husband.png'\n}];","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}
